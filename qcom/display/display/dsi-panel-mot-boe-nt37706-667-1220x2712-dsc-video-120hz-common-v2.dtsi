@@ -126,7 +126,6 @@
 			timing@0 {
 				cell-index = <0>;
 				qcom,mdss-dsi-video-mode;
-				qcom,mdss-dsi-cmd-mode;
 				qcom,mdss-dsi-panel-framerate = <60>;
 				qcom,mdss-dsi-panel-width = <1220>;
 				qcom,mdss-dsi-panel-height = <2712>;
